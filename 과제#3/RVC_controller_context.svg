@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="940" viewBox="0 0 1440 940" role="img" aria-labelledby="title desc">
+  <title id="title">RVC Controller Context Diagram</title>
+  <desc id="desc">하나의 프로세스인 RVC Controller가 장애물 센서와 먼지 센서로부터 관측 정보를 입력받아 이동 구동부, 청소 구동부, 물걸레 구동부로 제어 명령을 출력한다. 각 외부 엔터티는 Controller 소프트웨어 경계 밖의 논리적 장치이다.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 Z" fill="#334155"/>
+    </marker>
+    <style>
+      text { font-family: 'Malgun Gothic', 'Noto Sans KR', sans-serif; fill: #172033; }
+      .entity { fill: #f8fafc; stroke: #64748b; stroke-width: 2; }
+      .flow { fill: none; stroke: #334155; stroke-width: 2.5; marker-end: url(#arrow); stroke-linejoin: round; }
+      .id { font-size: 16px; font-weight: 700; fill: #475569; }
+      .name { font-size: 23px; font-weight: 700; }
+      .detail { font-size: 17px; fill: #475569; }
+      .label { font-size: 18px; font-weight: 600; }
+      .note { font-size: 16px; fill: #475569; }
+    </style>
+  </defs>
+  <rect width="1440" height="940" fill="white"/>
+  <text x="55" y="66" font-size="32" font-weight="700">RVC Controller</text>
+  <text x="55" y="100" font-size="20" fill="#475569">Context Diagram · 자동 청소 기능 · Structured Analysis</text>
+
+  <rect class="entity" x="50" y="230" width="310" height="145" rx="6"/>
+  <text class="id" x="75" y="263">E-01</text>
+  <text class="name" x="75" y="303">장애물 센서 계통</text>
+  <text class="detail" x="75" y="344">전방 · 좌측 · 우측 관측</text>
+
+  <rect class="entity" x="50" y="580" width="310" height="145" rx="6"/>
+  <text class="id" x="75" y="613">E-02</text>
+  <text class="name" x="75" y="653">먼지 센서 계통</text>
+  <text class="detail" x="75" y="694">먼지 감지</text>
+
+  <circle cx="710" cy="475" r="175" fill="#eff6ff" stroke="#2563eb" stroke-width="3"/>
+  <text x="710" y="425" text-anchor="middle" font-size="23" font-weight="700" fill="#1d4ed8">0</text>
+  <text x="710" y="474" text-anchor="middle" font-size="29" font-weight="700">RVC Controller</text>
+  <text x="710" y="516" text-anchor="middle" font-size="23">자동 청소 제어</text>
+  <text x="710" y="552" text-anchor="middle" class="detail">분석 대상 소프트웨어</text>
+
+  <rect class="entity" x="1080" y="165" width="310" height="145" rx="6"/>
+  <text class="id" x="1105" y="198">E-03</text>
+  <text class="name" x="1105" y="238">이동 구동부</text>
+  <text class="detail" x="1105" y="279">전진 · 후진 · 방향 전환</text>
+
+  <rect class="entity" x="1080" y="402" width="310" height="145" rx="6"/>
+  <text class="id" x="1105" y="435">E-04</text>
+  <text class="name" x="1105" y="475">청소 구동부</text>
+  <text class="detail" x="1105" y="516">청소 동작 · 출력 조절</text>
+
+  <rect class="entity" x="1080" y="640" width="310" height="145" rx="6"/>
+  <text class="id" x="1105" y="673">E-05</text>
+  <text class="name" x="1105" y="713">물걸레 구동부</text>
+  <text class="detail" x="1105" y="754">물걸레 동작</text>
+
+  <path class="flow" d="M 360 302 L 455 302 L 455 395 L 554 395"/>
+  <text class="label" x="380" y="231">F-01</text>
+  <text class="label" x="380" y="259">장애물 관측 정보</text>
+
+  <path class="flow" d="M 360 652 L 455 652 L 455 555 L 554 555"/>
+  <text class="label" x="380" y="700">F-02</text>
+  <text class="label" x="380" y="728">먼지 관측 정보</text>
+
+  <path class="flow" d="M 866 395 L 960 395 L 960 237 L 1080 237"/>
+  <text class="label" x="890" y="173">F-03</text>
+  <text class="label" x="890" y="201">이동 제어 명령</text>
+
+  <path class="flow" d="M 885 475 L 1080 475"/>
+  <text class="label" x="905" y="419">F-04</text>
+  <text class="label" x="905" y="447">청소 제어 명령</text>
+
+  <path class="flow" d="M 866 555 L 960 555 L 960 712 L 1080 712"/>
+  <text class="label" x="890" y="756">F-05</text>
+  <text class="label" x="890" y="784">물걸레 제어 명령</text>
+
+  <line x1="55" y1="840" x2="1385" y2="840" stroke="#cbd5e1"/>
+  <text class="note" x="55" y="874">원: 분석 대상 프로세스  |  사각형: Controller 경계 밖의 장치  |  화살표: 데이터·명령 전달</text>
+  <text class="note" x="55" y="907">근거: preliminary_requirements.md  ·  하드웨어 상세와 미정 인터페이스는 생략  ·  2026-11-06</text>
+</svg>

@@ -1,0 +1,1024 @@
+{
+  "scenario": "ST-12",
+  "definition": {
+    "id": "ST-12",
+    "name": "Narrow corridor with dust",
+    "start": [
+      4,
+      8
+    ],
+    "dir": "N",
+    "obstacles": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "dust": [
+      [
+        4,
+        4
+      ]
+    ],
+    "ticks": 15,
+    "functions": [
+      "F1",
+      "F6",
+      "F10",
+      "F2"
+    ],
+    "reqs": [
+      "REQ-02",
+      "REQ-03",
+      "REQ-09",
+      "REQ-10",
+      "REQ-16"
+    ],
+    "expected": "Side obstacles alone do not trigger avoidance: goes straight through the corridor with clean_up at (4,4); turns only at the top wall."
+  },
+  "trace": [
+    {
+      "tick": 0,
+      "x": 4,
+      "y": 8,
+      "dir": "N",
+      "turnCount": 0,
+      "turnDir": null,
+      "sensors": {
+        "front": false,
+        "left": false,
+        "right": false,
+        "dust": false
+      },
+      "interrupts": [],
+      "ctrl": {
+        "tick": 0,
+        "front": 0,
+        "left": 0,
+        "right": 0,
+        "dust": 0,
+        "frontBlocked": 0,
+        "sideOption": "Left Open",
+        "event": "Path Clear",
+        "previousState": "Forward",
+        "state": "Forward",
+        "turnStart": 0,
+        "turnComplete": 0,
+        "turnTimer": 0,
+        "powerUpActive": 0,
+        "powerUpTimer": 0,
+        "direction": "Forward",
+        "clean": "clean_on"
+      },
+      "move": null,
+      "obstacles": [
+        "3,2",
+        "3,3",
+        "3,4",
+        "3,5",
+        "3,6",
+        "5,2",
+        "5,3",
+        "5,4",
+        "5,5",
+        "5,6"
+      ],
+      "dust": [
+        "4,4"
+      ],
+      "cleaned": [],
+      "collisions": 0,
+      "dustCleaned": 0
+    },
+    {
+      "tick": 1,
+      "x": 4,
+      "y": 7,
+      "dir": "N",
+      "turnCount": 0,
+      "turnDir": null,
+      "sensors": {
+        "front": false,
+        "left": false,
+        "right": false,
+        "dust": false
+      },
+      "interrupts": [],
+      "ctrl": {
+        "tick": 1,
+        "front": 0,
+        "left": 0,
+        "right": 0,
+        "dust": 0,
+        "frontBlocked": 0,
+        "sideOption": "Left Open",
+        "event": "Path Clear",
+        "previousState": "Forward",
+        "state": "Forward",
+        "turnStart": 0,
+        "turnComplete": 1,
+        "turnTimer": 0,
+        "powerUpActive": 0,
+        "powerUpTimer": 0,
+        "direction": "Forward",
+        "clean": "clean_on"
+      },
+      "move": "Forward → (4,7)",
+      "obstacles": [
+        "3,2",
+        "3,3",
+        "3,4",
+        "3,5",
+        "3,6",
+        "5,2",
+        "5,3",
+        "5,4",
+        "5,5",
+        "5,6"
+      ],
+      "dust": [
+        "4,4"
+      ],
+      "cleaned": [
+        "4,8"
+      ],
+      "collisions": 0,
+      "dustCleaned": 0
+    },
+    {
+      "tick": 2,
+      "x": 4,
+      "y": 6,
+      "dir": "N",
+      "turnCount": 0,
+      "turnDir": null,
+      "sensors": {
+        "front": false,
+        "left": false,
+        "right": false,
+        "dust": false
+      },
+      "interrupts": [],
+      "ctrl": {
+        "tick": 2,
+        "front": 0,
+        "left": 0,
+        "right": 0,
+        "dust": 0,
+        "frontBlocked": 0,
+        "sideOption": "Left Open",
+        "event": "Path Clear",
+        "previousState": "Forward",
+        "state": "Forward",
+        "turnStart": 0,
+        "turnComplete": 1,
+        "turnTimer": 0,
+        "powerUpActive": 0,
+        "powerUpTimer": 0,
+        "direction": "Forward",
+        "clean": "clean_on"
+      },
+      "move": "Forward → (4,6)",
+      "obstacles": [
+        "3,2",
+        "3,3",
+        "3,4",
+        "3,5",
+        "3,6",
+        "5,2",
+        "5,3",
+        "5,4",
+        "5,5",
+        "5,6"
+      ],
+      "dust": [
+        "4,4"
+      ],
+      "cleaned": [
+        "4,8",
+        "4,7"
+      ],
+      "collisions": 0,
+      "dustCleaned": 0
+    },
+    {
+      "tick": 3,
+      "x": 4,
+      "y": 5,
+      "dir": "N",
+      "turnCount": 0,
+      "turnDir": null,
+      "sensors": {
+        "front": false,
+        "left": true,
+        "right": true,
+        "dust": false
+      },
+      "interrupts": [],
+      "ctrl": {
+        "tick": 3,
+        "front": 0,
+        "left": 1,
+        "right": 1,
+        "dust": 0,
+        "frontBlocked": 0,
+        "sideOption": "Both Blocked",
+        "event": "Path Clear",
+        "previousState": "Forward",
+        "state": "Forward",
+        "turnStart": 0,
+        "turnComplete": 1,
+        "turnTimer": 0,
+        "powerUpActive": 0,
+        "powerUpTimer": 0,
+        "direction": "Forward",
+        "clean": "clean_on"
+      },
+      "move": "Forward → (4,5)",
+      "obstacles": [
+        "3,2",
+        "3,3",
+        "3,4",
+        "3,5",
+        "3,6",
+        "5,2",
+        "5,3",
+        "5,4",
+        "5,5",
+        "5,6"
+      ],
+      "dust": [
+        "4,4"
+      ],
+      "cleaned": [
+        "4,8",
+        "4,7",
+        "4,6"
+      ],
+      "collisions": 0,
+      "dustCleaned": 0
+    },
+    {
+      "tick": 4,
+      "x": 4,
+      "y": 4,
+      "dir": "N",
+      "turnCount": 0,
+      "turnDir": null,
+      "sensors": {
+        "front": false,
+        "left": true,
+        "right": true,
+        "dust": false
+      },
+      "interrupts": [],
+      "ctrl": {
+        "tick": 4,
+        "front": 0,
+        "left": 1,
+        "right": 1,
+        "dust": 0,
+        "frontBlocked": 0,
+        "sideOption": "Both Blocked",
+        "event": "Path Clear",
+        "previousState": "Forward",
+        "state": "Forward",
+        "turnStart": 0,
+        "turnComplete": 1,
+        "turnTimer": 0,
+        "powerUpActive": 0,
+        "powerUpTimer": 0,
+        "direction": "Forward",
+        "clean": "clean_on"
+      },
+      "move": "Forward → (4,4)",
+      "obstacles": [
+        "3,2",
+        "3,3",
+        "3,4",
+        "3,5",
+        "3,6",
+        "5,2",
+        "5,3",
+        "5,4",
+        "5,5",
+        "5,6"
+      ],
+      "dust": [
+        "4,4"
+      ],
+      "cleaned": [
+        "4,8",
+        "4,7",
+        "4,6",
+        "4,5"
+      ],
+      "collisions": 0,
+      "dustCleaned": 0
+    },
+    {
+      "tick": 5,
+      "x": 4,
+      "y": 3,
+      "dir": "N",
+      "turnCount": 0,
+      "turnDir": null,
+      "sensors": {
+        "front": false,
+        "left": true,
+        "right": true,
+        "dust": true
+      },
+      "interrupts": [],
+      "ctrl": {
+        "tick": 5,
+        "front": 0,
+        "left": 1,
+        "right": 1,
+        "dust": 1,
+        "frontBlocked": 0,
+        "sideOption": "Both Blocked",
+        "event": "Path Clear",
+        "previousState": "Forward",
+        "state": "Forward",
+        "turnStart": 0,
+        "turnComplete": 1,
+        "turnTimer": 0,
+        "powerUpActive": 1,
+        "powerUpTimer": 2,
+        "direction": "Forward",
+        "clean": "clean_up"
+      },
+      "move": "Forward → (4,3)",
+      "obstacles": [
+        "3,2",
+        "3,3",
+        "3,4",
+        "3,5",
+        "3,6",
+        "5,2",
+        "5,3",
+        "5,4",
+        "5,5",
+        "5,6"
+      ],
+      "dust": [],
+      "cleaned": [
+        "4,8",
+        "4,7",
+        "4,6",
+        "4,5",
+        "4,4"
+      ],
+      "collisions": 0,
+      "dustCleaned": 1
+    },
+    {
+      "tick": 6,
+      "x": 4,
+      "y": 2,
+      "dir": "N",
+      "turnCount": 0,
+      "turnDir": null,
+      "sensors": {
+        "front": false,
+        "left": true,
+        "right": true,
+        "dust": false
+      },
+      "interrupts": [],
+      "ctrl": {
+        "tick": 6,
+        "front": 0,
+        "left": 1,
+        "right": 1,
+        "dust": 0,
+        "frontBlocked": 0,
+        "sideOption": "Both Blocked",
+        "event": "Path Clear",
+        "previousState": "Forward",
+        "state": "Forward",
+        "turnStart": 0,
+        "turnComplete": 1,
+        "turnTimer": 0,
+        "powerUpActive": 1,
+        "powerUpTimer": 1,
+        "direction": "Forward",
+        "clean": "clean_up"
+      },
+      "move": "Forward → (4,2)",
+      "obstacles": [
+        "3,2",
+        "3,3",
+        "3,4",
+        "3,5",
+        "3,6",
+        "5,2",
+        "5,3",
+        "5,4",
+        "5,5",
+        "5,6"
+      ],
+      "dust": [],
+      "cleaned": [
+        "4,8",
+        "4,7",
+        "4,6",
+        "4,5",
+        "4,4",
+        "4,3"
+      ],
+      "collisions": 0,
+      "dustCleaned": 1
+    },
+    {
+      "tick": 7,
+      "x": 4,
+      "y": 1,
+      "dir": "N",
+      "turnCount": 0,
+      "turnDir": null,
+      "sensors": {
+        "front": false,
+        "left": true,
+        "right": true,
+        "dust": false
+      },
+      "interrupts": [],
+      "ctrl": {
+        "tick": 7,
+        "front": 0,
+        "left": 1,
+        "right": 1,
+        "dust": 0,
+        "frontBlocked": 0,
+        "sideOption": "Both Blocked",
+        "event": "Path Clear",
+        "previousState": "Forward",
+        "state": "Forward",
+        "turnStart": 0,
+        "turnComplete": 1,
+        "turnTimer": 0,
+        "powerUpActive": 1,
+        "powerUpTimer": 0,
+        "direction": "Forward",
+        "clean": "clean_up"
+      },
+      "move": "Forward → (4,1)",
+      "obstacles": [
+        "3,2",
+        "3,3",
+        "3,4",
+        "3,5",
+        "3,6",
+        "5,2",
+        "5,3",
+        "5,4",
+        "5,5",
+        "5,6"
+      ],
+      "dust": [],
+      "cleaned": [
+        "4,8",
+        "4,7",
+        "4,6",
+        "4,5",
+        "4,4",
+        "4,3",
+        "4,2"
+      ],
+      "collisions": 0,
+      "dustCleaned": 1
+    },
+    {
+      "tick": 8,
+      "x": 4,
+      "y": 0,
+      "dir": "N",
+      "turnCount": 0,
+      "turnDir": null,
+      "sensors": {
+        "front": false,
+        "left": false,
+        "right": false,
+        "dust": false
+      },
+      "interrupts": [],
+      "ctrl": {
+        "tick": 8,
+        "front": 0,
+        "left": 0,
+        "right": 0,
+        "dust": 0,
+        "frontBlocked": 0,
+        "sideOption": "Left Open",
+        "event": "Path Clear",
+        "previousState": "Forward",
+        "state": "Forward",
+        "turnStart": 0,
+        "turnComplete": 1,
+        "turnTimer": 0,
+        "powerUpActive": 0,
+        "powerUpTimer": 0,
+        "direction": "Forward",
+        "clean": "clean_on"
+      },
+      "move": "Forward → (4,0)",
+      "obstacles": [
+        "3,2",
+        "3,3",
+        "3,4",
+        "3,5",
+        "3,6",
+        "5,2",
+        "5,3",
+        "5,4",
+        "5,5",
+        "5,6"
+      ],
+      "dust": [],
+      "cleaned": [
+        "4,8",
+        "4,7",
+        "4,6",
+        "4,5",
+        "4,4",
+        "4,3",
+        "4,2",
+        "4,1"
+      ],
+      "collisions": 0,
+      "dustCleaned": 1
+    },
+    {
+      "tick": 9,
+      "x": 4,
+      "y": 0,
+      "dir": "N",
+      "turnCount": 1,
+      "turnDir": "Turn Left",
+      "sensors": {
+        "front": true,
+        "left": false,
+        "right": false,
+        "dust": false
+      },
+      "interrupts": [
+        "front=1"
+      ],
+      "ctrl": {
+        "tick": 9,
+        "front": 1,
+        "left": 0,
+        "right": 0,
+        "dust": 0,
+        "frontBlocked": 1,
+        "sideOption": "Left Open",
+        "event": "Obstacle Turn Left",
+        "previousState": "Forward",
+        "state": "TurningLeft",
+        "turnStart": 1,
+        "turnComplete": 1,
+        "turnTimer": 2,
+        "powerUpActive": 0,
+        "powerUpTimer": 0,
+        "direction": "Turn Left",
+        "clean": "clean_off"
+      },
+      "move": "Turn Left 1/3",
+      "obstacles": [
+        "3,2",
+        "3,3",
+        "3,4",
+        "3,5",
+        "3,6",
+        "5,2",
+        "5,3",
+        "5,4",
+        "5,5",
+        "5,6"
+      ],
+      "dust": [],
+      "cleaned": [
+        "4,8",
+        "4,7",
+        "4,6",
+        "4,5",
+        "4,4",
+        "4,3",
+        "4,2",
+        "4,1"
+      ],
+      "collisions": 0,
+      "dustCleaned": 1
+    },
+    {
+      "tick": 10,
+      "x": 4,
+      "y": 0,
+      "dir": "N",
+      "turnCount": 2,
+      "turnDir": "Turn Left",
+      "sensors": {
+        "front": true,
+        "left": false,
+        "right": false,
+        "dust": false
+      },
+      "interrupts": [],
+      "ctrl": {
+        "tick": 10,
+        "front": 1,
+        "left": 0,
+        "right": 0,
+        "dust": 0,
+        "frontBlocked": 1,
+        "sideOption": "Left Open",
+        "event": "Turning",
+        "previousState": "TurningLeft",
+        "state": "TurningLeft",
+        "turnStart": 0,
+        "turnComplete": 0,
+        "turnTimer": 1,
+        "powerUpActive": 0,
+        "powerUpTimer": 0,
+        "direction": "Turn Left",
+        "clean": "clean_off"
+      },
+      "move": "Turn Left 2/3",
+      "obstacles": [
+        "3,2",
+        "3,3",
+        "3,4",
+        "3,5",
+        "3,6",
+        "5,2",
+        "5,3",
+        "5,4",
+        "5,5",
+        "5,6"
+      ],
+      "dust": [],
+      "cleaned": [
+        "4,8",
+        "4,7",
+        "4,6",
+        "4,5",
+        "4,4",
+        "4,3",
+        "4,2",
+        "4,1"
+      ],
+      "collisions": 0,
+      "dustCleaned": 1
+    },
+    {
+      "tick": 11,
+      "x": 4,
+      "y": 0,
+      "dir": "W",
+      "turnCount": 0,
+      "turnDir": null,
+      "sensors": {
+        "front": true,
+        "left": false,
+        "right": false,
+        "dust": false
+      },
+      "interrupts": [],
+      "ctrl": {
+        "tick": 11,
+        "front": 1,
+        "left": 0,
+        "right": 0,
+        "dust": 0,
+        "frontBlocked": 1,
+        "sideOption": "Left Open",
+        "event": "Turning",
+        "previousState": "TurningLeft",
+        "state": "TurningLeft",
+        "turnStart": 0,
+        "turnComplete": 0,
+        "turnTimer": 0,
+        "powerUpActive": 0,
+        "powerUpTimer": 0,
+        "direction": "Turn Left",
+        "clean": "clean_off"
+      },
+      "move": "Turn Left 3/3 → heading W",
+      "obstacles": [
+        "3,2",
+        "3,3",
+        "3,4",
+        "3,5",
+        "3,6",
+        "5,2",
+        "5,3",
+        "5,4",
+        "5,5",
+        "5,6"
+      ],
+      "dust": [],
+      "cleaned": [
+        "4,8",
+        "4,7",
+        "4,6",
+        "4,5",
+        "4,4",
+        "4,3",
+        "4,2",
+        "4,1"
+      ],
+      "collisions": 0,
+      "dustCleaned": 1
+    },
+    {
+      "tick": 12,
+      "x": 3,
+      "y": 0,
+      "dir": "W",
+      "turnCount": 0,
+      "turnDir": null,
+      "sensors": {
+        "front": false,
+        "left": false,
+        "right": true,
+        "dust": false
+      },
+      "interrupts": [
+        "front=0"
+      ],
+      "ctrl": {
+        "tick": 12,
+        "front": 0,
+        "left": 0,
+        "right": 1,
+        "dust": 0,
+        "frontBlocked": 0,
+        "sideOption": "Left Open",
+        "event": "Path Clear",
+        "previousState": "TurningLeft",
+        "state": "Forward",
+        "turnStart": 0,
+        "turnComplete": 1,
+        "turnTimer": 0,
+        "powerUpActive": 0,
+        "powerUpTimer": 0,
+        "direction": "Forward",
+        "clean": "clean_on"
+      },
+      "move": "Forward → (3,0)",
+      "obstacles": [
+        "3,2",
+        "3,3",
+        "3,4",
+        "3,5",
+        "3,6",
+        "5,2",
+        "5,3",
+        "5,4",
+        "5,5",
+        "5,6"
+      ],
+      "dust": [],
+      "cleaned": [
+        "4,8",
+        "4,7",
+        "4,6",
+        "4,5",
+        "4,4",
+        "4,3",
+        "4,2",
+        "4,1",
+        "4,0"
+      ],
+      "collisions": 0,
+      "dustCleaned": 1
+    },
+    {
+      "tick": 13,
+      "x": 2,
+      "y": 0,
+      "dir": "W",
+      "turnCount": 0,
+      "turnDir": null,
+      "sensors": {
+        "front": false,
+        "left": false,
+        "right": true,
+        "dust": false
+      },
+      "interrupts": [],
+      "ctrl": {
+        "tick": 13,
+        "front": 0,
+        "left": 0,
+        "right": 1,
+        "dust": 0,
+        "frontBlocked": 0,
+        "sideOption": "Left Open",
+        "event": "Path Clear",
+        "previousState": "Forward",
+        "state": "Forward",
+        "turnStart": 0,
+        "turnComplete": 1,
+        "turnTimer": 0,
+        "powerUpActive": 0,
+        "powerUpTimer": 0,
+        "direction": "Forward",
+        "clean": "clean_on"
+      },
+      "move": "Forward → (2,0)",
+      "obstacles": [
+        "3,2",
+        "3,3",
+        "3,4",
+        "3,5",
+        "3,6",
+        "5,2",
+        "5,3",
+        "5,4",
+        "5,5",
+        "5,6"
+      ],
+      "dust": [],
+      "cleaned": [
+        "4,8",
+        "4,7",
+        "4,6",
+        "4,5",
+        "4,4",
+        "4,3",
+        "4,2",
+        "4,1",
+        "4,0",
+        "3,0"
+      ],
+      "collisions": 0,
+      "dustCleaned": 1
+    },
+    {
+      "tick": 14,
+      "x": 1,
+      "y": 0,
+      "dir": "W",
+      "turnCount": 0,
+      "turnDir": null,
+      "sensors": {
+        "front": false,
+        "left": false,
+        "right": true,
+        "dust": false
+      },
+      "interrupts": [],
+      "ctrl": {
+        "tick": 14,
+        "front": 0,
+        "left": 0,
+        "right": 1,
+        "dust": 0,
+        "frontBlocked": 0,
+        "sideOption": "Left Open",
+        "event": "Path Clear",
+        "previousState": "Forward",
+        "state": "Forward",
+        "turnStart": 0,
+        "turnComplete": 1,
+        "turnTimer": 0,
+        "powerUpActive": 0,
+        "powerUpTimer": 0,
+        "direction": "Forward",
+        "clean": "clean_on"
+      },
+      "move": "Forward → (1,0)",
+      "obstacles": [
+        "3,2",
+        "3,3",
+        "3,4",
+        "3,5",
+        "3,6",
+        "5,2",
+        "5,3",
+        "5,4",
+        "5,5",
+        "5,6"
+      ],
+      "dust": [],
+      "cleaned": [
+        "4,8",
+        "4,7",
+        "4,6",
+        "4,5",
+        "4,4",
+        "4,3",
+        "4,2",
+        "4,1",
+        "4,0",
+        "3,0",
+        "2,0"
+      ],
+      "collisions": 0,
+      "dustCleaned": 1
+    },
+    {
+      "tick": 15,
+      "x": 0,
+      "y": 0,
+      "dir": "W",
+      "turnCount": 0,
+      "turnDir": null,
+      "sensors": {
+        "front": false,
+        "left": false,
+        "right": true,
+        "dust": false
+      },
+      "interrupts": [],
+      "ctrl": {
+        "tick": 15,
+        "front": 0,
+        "left": 0,
+        "right": 1,
+        "dust": 0,
+        "frontBlocked": 0,
+        "sideOption": "Left Open",
+        "event": "Path Clear",
+        "previousState": "Forward",
+        "state": "Forward",
+        "turnStart": 0,
+        "turnComplete": 1,
+        "turnTimer": 0,
+        "powerUpActive": 0,
+        "powerUpTimer": 0,
+        "direction": "Forward",
+        "clean": "clean_on"
+      },
+      "move": "Forward → (0,0)",
+      "obstacles": [
+        "3,2",
+        "3,3",
+        "3,4",
+        "3,5",
+        "3,6",
+        "5,2",
+        "5,3",
+        "5,4",
+        "5,5",
+        "5,6"
+      ],
+      "dust": [],
+      "cleaned": [
+        "4,8",
+        "4,7",
+        "4,6",
+        "4,5",
+        "4,4",
+        "4,3",
+        "4,2",
+        "4,1",
+        "4,0",
+        "3,0",
+        "2,0",
+        "1,0"
+      ],
+      "collisions": 0,
+      "dustCleaned": 1
+    }
+  ]
+}

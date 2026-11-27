@@ -1,0 +1,13 @@
+flowchart LR
+    OBS["E-01 장애물 센서 계통"]
+    DUST["E-02 먼지 센서 계통"]
+    CTRL(("0. RVC Controller<br/>자동 청소 제어"))
+    DRIVE["E-03 이동 구동부"]
+    CLEAN["E-04 청소 구동부"]
+    MOP["E-05 물걸레 구동부"]
+
+    OBS -->|"F-01 장애물 관측 정보"| CTRL
+    DUST -->|"F-02 먼지 관측 정보"| CTRL
+    CTRL -->|"F-03 이동 제어 명령"| DRIVE
+    CTRL -->|"F-04 청소 제어 명령"| CLEAN
+    CTRL -->|"F-05 물걸레 제어 명령"| MOP

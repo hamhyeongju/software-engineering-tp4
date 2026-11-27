@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RVC System Test Simulator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>RVC System Test Simulator</h1>
+  <span class="sub">10×10 grid · max 100 ticks · controller = C11 <code>rvc_main</code> (local back-end process)</span>
+</header>
+<main>
+  <section class="left">
+    <div class="scenario-bar">
+      <select id="scenario"></select>
+      <span id="tickLabel" class="tick">Tick 0 / 0</span>
+    </div>
+    <div id="grid" class="grid"></div>
+    <div class="legend">
+      <span><i class="lg rvc"></i>RVC (arrow = heading)</span>
+      <span><i class="lg obs"></i>Obstacle / wall</span>
+      <span><i class="lg dust"></i>Dust</span>
+      <span><i class="lg clean"></i>Cleaned path</span>
+    </div>
+    <div class="controls">
+      <button id="btnStart">▶ Start</button>
+      <button id="btnPause">⏸ Pause</button>
+      <button id="btnStep">Step ▸</button>
+      <button id="btnBack">◂ Step Back</button>
+      <button id="btnReset">Reset</button>
+      <button id="btnRestart">Restart</button>
+      <label>Speed <input id="speed" type="range" min="20" max="800" value="250"></label>
+    </div>
+    <div class="edit">
+      <label><input type="checkbox" id="editMode"> Map edit mode</label>
+      <select id="tool"><option value="obstacle">Obstacle</option><option value="dust">Dust</option><option value="start">RVC start</option><option value="erase">Erase</option></select>
+      <select id="startDir"><option>N</option><option>E</option><option>S</option><option>W</option></select>
+      <button id="btnClear">Clear map</button>
+      <button id="btnSaveMap">Save as custom scenario</button>
+      <span id="editMsg" class="msg"></span>
+    </div>
+  </section>
+  <section class="right">
+    <div class="panel" id="scenarioPanel"></div>
+    <div class="panel">
+      <h2>State Inspector</h2>
+      <table id="inspector" class="kv"></table>
+    </div>
+    <div class="panel">
+      <h2>Human Evaluation</h2>
+      <div class="eval">
+        <label><input type="radio" name="verdict" value="PASS"> PASS</label>
+        <label><input type="radio" name="verdict" value="FAIL"> FAIL</label>
+        <label><input type="radio" name="verdict" value="INCONCLUSIVE"> INCONCLUSIVE</label>
+        <input id="evaluator" placeholder="Evaluator">
+      </div>
+      <textarea id="observations" rows="2" placeholder="Observations / related ticks"></textarea>
+      <button id="btnSaveEval">Save evaluation</button>
+      <button id="btnExport">Export trace</button>
+      <span id="evalMsg" class="msg"></span>
+    </div>
+  </section>
+  <section class="history panel">
+    <h2>Execution History</h2>
+    <div class="hwrap"><table id="history"></table></div>
+  </section>
+</main>
+<script src="scenarios.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
