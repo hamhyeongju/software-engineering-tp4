@@ -49,6 +49,7 @@ ctest --test-dir build --output-on-failure
 - 과제 #3의 AI 테스트는 **비교 대상**이며 그대로 재사용하지 않음 (케이스 단위로 대조)
 - 커버리지 이후 **Mutation Testing**(M1 연산자 변경 / M2 조건 삭제 / M3 대입 변경)
 - PART 2의 본체는 **에이전트 동작 로그 직접 분석** — "시스템 스펙만 보고 어떻게 유닛 테스트를 만들었는가"
+- 과제 #4 전 과정은 **Entire CLI**로 기록한다 (`brew install entire-cli` → `entire enable`, **구현 착수 전** 필수). 과제 #3 로그는 Entire 소급 불가 → Codex/Claude 원본 세션으로 분석
 
 ### MC/DC 측정 (gcov는 MC/DC 미지원 → clang instr-profile)
 
