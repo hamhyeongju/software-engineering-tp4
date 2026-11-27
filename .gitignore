@@ -1,39 +1,102 @@
-# OS
+# ─────────────────────────────────────────────────────────────
+# RVC_SASD — 무시 규칙
+# 원칙: "다시 만들 수 있는 것"만 무시한다.
+#       산출물(보고서·PDF·캡처·커버리지 결과·로그 증거)은 반드시 커밋한다.
+# ─────────────────────────────────────────────────────────────
+
+# ── OS ──
 .DS_Store
+._*
+.Spotlight-V100/
+.Trashes/
+.fseventsd/
 Thumbs.db
+desktop.ini
 
-# 의존성
-node_modules/
-.venv/
-venv/
-__pycache__/
-*.pyc
+# ── 에디터 / IDE ──
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.code-workspace
 
-# 빌드 산출물
+# ── 비밀 / 로컬 전용 설정 ──
+.env
+.env.*
+!.env.example
+.claude/settings.local.json
+.cursor/*.local.json
+
+# ── C / C++ / CMake 빌드 산출물 ──
 build/
-build-cov/
 build-*/
+build_*/
 cmake-build-*/
+out/
 CMakeFiles/
 CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+Testing/
 *.o
 *.obj
-*.exe
+*.d
 *.a
 *.so
+*.so.*
 *.dylib
+*.exe
+*.out
+a.out
+*.dSYM/
 
-# 커버리지 / 프로파일 / 로그
-*.profraw
-*.profdata
+# ── 커버리지 (gcov / llvm-cov) ──
+# 주의: artifacts/Implementation/coverage/ 는 과제 증거물이므로 무시하지 않는다.
 *.gcda
 *.gcno
 *.gcov
-coverage/
-coverage.txt
-*.log
+*.profraw
+*.profdata
+*.lcov
+lcov.info
+coverage.info
+htmlcov/
+coverage_html/
 
-# 에디터
-.vscode/
-.idea/
-*.code-workspace
+# ── Python ──
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+env/
+
+# ── Node ──
+node_modules/
+npm-debug.log*
+yarn-error.log*
+.pnpm-store/
+
+# ── LaTeX / Office 임시 파일 ──
+*.aux
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.toc
+*.lof
+*.lot
+*.lol
+~$*
+
+# ── 로그 / 임시 ──
+# 루트와 빌드 디렉터리의 잡음만 막는다.
+# (artifacts/ 아래의 ctest_green.log, coverage_run.log 같은 증거 로그는 커밋 대상)
+/*.log
+build*/**/*.log
+cmake-build-*/**/*.log
+*.tmp
+*.bak
+*.orig
+*.rej
