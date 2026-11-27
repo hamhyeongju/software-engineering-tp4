@@ -1,0 +1,85 @@
+Test project C:/Users/passi/OneDrive/바탕 화면/docs/sasd/build
+      Start  1: ControllerTest.REQ02_InitialForwardWithCleaning
+ 1/40 Test  #1: ControllerTest.REQ02_InitialForwardWithCleaning ....................................   Passed    0.08 sec
+      Start  2: ControllerTest.REQ03_REQ12_REQ13_FrontObstacleTurnsLeftForThreeTicksWithCleanOff
+ 2/40 Test  #2: ControllerTest.REQ03_REQ12_REQ13_FrontObstacleTurnsLeftForThreeTicksWithCleanOff ...   Passed    0.06 sec
+      Start  3: ControllerTest.REQ03_TurnsRightWhenLeftBlocked
+ 3/40 Test  #3: ControllerTest.REQ03_TurnsRightWhenLeftBlocked .....................................   Passed    0.04 sec
+      Start  4: ControllerTest.REQ04_REQ19_BackwardUntilSideOpensThenTurn
+ 4/40 Test  #4: ControllerTest.REQ04_REQ19_BackwardUntilSideOpensThenTurn ..........................   Passed    0.07 sec
+      Start  5: ControllerTest.REQ12_BackwardPrefersLeftWhenBothOpen
+ 5/40 Test  #5: ControllerTest.REQ12_BackwardPrefersLeftWhenBothOpen ...............................   Passed    0.12 sec
+      Start  6: ControllerTest.REQ05_REQ16_REQ18_DustGivesThreeTicksCleanUp
+ 6/40 Test  #6: ControllerTest.REQ05_REQ16_REQ18_DustGivesThreeTicksCleanUp ........................   Passed    0.07 sec
+      Start  7: ControllerTest.REQ17_ObstacleCancelsPowerUp
+ 7/40 Test  #7: ControllerTest.REQ17_ObstacleCancelsPowerUp ........................................   Passed    0.13 sec
+      Start  8: ControllerTest.A04_TurnCompletionRechecksFront
+ 8/40 Test  #8: ControllerTest.A04_TurnCompletionRechecksFront .....................................   Passed    0.12 sec
+      Start  9: ControllerTest.SnapshotRecordsInputsAndState
+ 9/40 Test  #9: ControllerTest.SnapshotRecordsInputsAndState .......................................   Passed    0.07 sec
+      Start 10: ControllerNull.NullControllerIsSafe
+10/40 Test #10: ControllerNull.NullControllerIsSafe ................................................   Passed    0.06 sec
+      Start 11: SensorInput.REQ08_FrontValueIsLatchedUntilNextInterrupt
+11/40 Test #11: SensorInput.REQ08_FrontValueIsLatchedUntilNextInterrupt ............................   Passed    0.05 sec
+      Start 12: SensorInput.REQ09_REQ10_REQ11_PeriodicValuesAreSampled
+12/40 Test #12: SensorInput.REQ09_REQ10_REQ11_PeriodicValuesAreSampled .............................   Passed    0.06 sec
+      Start 13: SensorInput.NullPointersAreIgnored
+13/40 Test #13: SensorInput.NullPointersAreIgnored .................................................   Passed    0.06 sec
+      Start 14: Avoidance.FrontClearIsNotBlocked
+14/40 Test #14: Avoidance.FrontClearIsNotBlocked ...................................................   Passed    0.14 sec
+      Start 15: Avoidance.REQ12_LeftHasPriorityWhenBothSidesOpen
+15/40 Test #15: Avoidance.REQ12_LeftHasPriorityWhenBothSidesOpen ...................................   Passed    0.08 sec
+      Start 16: Avoidance.REQ03_RightWhenLeftBlocked
+16/40 Test #16: Avoidance.REQ03_RightWhenLeftBlocked ...............................................   Passed    0.05 sec
+      Start 17: Avoidance.REQ04_AllBlocked
+17/40 Test #17: Avoidance.REQ04_AllBlocked .........................................................   Passed    0.07 sec
+      Start 18: Avoidance.NullStatusIsTreatedAsClear
+18/40 Test #18: Avoidance.NullStatusIsTreatedAsClear ...............................................   Passed    0.08 sec
+      Start 19: TurnTimer.REQ13_CompletesAfterThreeConsumes
+19/40 Test #19: TurnTimer.REQ13_CompletesAfterThreeConsumes ........................................   Passed    0.10 sec
+      Start 20: TurnTimer.NullPointersAreIgnored
+20/40 Test #20: TurnTimer.NullPointersAreIgnored ...................................................   Passed    0.06 sec
+      Start 21: DetectEvent.ForwardPathClear
+21/40 Test #21: DetectEvent.ForwardPathClear .......................................................   Passed    0.05 sec
+      Start 22: DetectEvent.ForwardObstacleUsesSideOption
+22/40 Test #22: DetectEvent.ForwardObstacleUsesSideOption ..........................................   Passed    0.05 sec
+      Start 23: DetectEvent.TurningUntilComplete
+23/40 Test #23: DetectEvent.TurningUntilComplete ...................................................   Passed    0.04 sec
+      Start 24: DetectEvent.REQ19_BackwardUsesSidesEvenIfFrontClear
+24/40 Test #24: DetectEvent.REQ19_BackwardUsesSidesEvenIfFrontClear ................................   Passed    0.04 sec
+      Start 25: DrivingFsm.T1_ForwardStaysForward
+25/40 Test #25: DrivingFsm.T1_ForwardStaysForward ..................................................   Passed    0.04 sec
+      Start 26: DrivingFsm.T2_T3_ForwardToTurning
+26/40 Test #26: DrivingFsm.T2_T3_ForwardToTurning ..................................................   Passed    0.05 sec
+      Start 27: DrivingFsm.T4_T5_Backward
+27/40 Test #27: DrivingFsm.T4_T5_Backward ..........................................................   Passed    0.05 sec
+      Start 28: DrivingFsm.T6_T7_BackwardToTurning
+28/40 Test #28: DrivingFsm.T6_T7_BackwardToTurning .................................................   Passed    0.06 sec
+      Start 29: DrivingFsm.T8_T9_TurningKeepsTurning
+29/40 Test #29: DrivingFsm.T8_T9_TurningKeepsTurning ...............................................   Passed    0.04 sec
+      Start 30: DrivingFsm.T10_TurnCompleteGoesForward
+30/40 Test #30: DrivingFsm.T10_TurnCompleteGoesForward .............................................   Passed    0.04 sec
+      Start 31: DrivingFsm.NullTurnStartIsAllowed
+31/40 Test #31: DrivingFsm.NullTurnStartIsAllowed ..................................................   Passed    0.03 sec
+      Start 32: DrivingUpdate.REQ13_TurnLastsExactlyThreeTicks
+32/40 Test #32: DrivingUpdate.REQ13_TurnLastsExactlyThreeTicks .....................................   Passed    0.04 sec
+      Start 33: DrivingUpdate.TraceIsOptional
+33/40 Test #33: DrivingUpdate.TraceIsOptional ......................................................   Passed    0.03 sec
+      Start 34: DrivingUpdate.NullStateReturnsForward
+34/40 Test #34: DrivingUpdate.NullStateReturnsForward ..............................................   Passed    0.03 sec
+      Start 35: PowerUp.REQ16_ThreeTicksAfterDust
+35/40 Test #35: PowerUp.REQ16_ThreeTicksAfterDust ..................................................   Passed    0.03 sec
+      Start 36: PowerUp.A06_DustAgainRestartsTimer
+36/40 Test #36: PowerUp.A06_DustAgainRestartsTimer .................................................   Passed    0.03 sec
+      Start 37: PowerUp.A05_A07_NotForwardCancelsAndIgnoresDust
+37/40 Test #37: PowerUp.A05_A07_NotForwardCancelsAndIgnoresDust ....................................   Passed    0.04 sec
+      Start 38: PowerUp.NullStateIsInactive
+38/40 Test #38: PowerUp.NullStateIsInactive ........................................................   Passed    0.03 sec
+      Start 39: Output.REQ14_DirectionMapping
+39/40 Test #39: Output.REQ14_DirectionMapping ......................................................   Passed    0.04 sec
+      Start 40: Output.REQ17_REQ18_CleanMapping
+40/40 Test #40: Output.REQ17_REQ18_CleanMapping ....................................................   Passed    0.03 sec
+
+100% tests passed out of 40
+
+Total Test time (real) =   3.24 sec
